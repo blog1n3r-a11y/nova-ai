@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090914">
+  <meta name="description" content="NOVA AI — твоя интеллектуальная AI-платформа">
+  <title>NOVA AI</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #090914;
+      color: #f5f3ff;
+      font-family: Arial, sans-serif;
+      display: grid;
+      place-items: center;
+      padding: 24px;
+    }
+    main { width: 100%; max-width: 720px; text-align: center; }
+    .logo {
+      width: 68px; height: 68px; margin: 0 auto 24px;
+      display: grid; place-items: center; border-radius: 22px;
+      background: linear-gradient(135deg, #a78bfa, #6d4aff);
+      font-size: 34px; font-weight: 800;
+      box-shadow: 0 12px 50px #7652ff55;
+    }
+    h1 { font-size: clamp(42px, 9vw, 76px); margin: 0; letter-spacing: -3px; }
+    h1 span { color: #a78bfa; }
+    p { color: #aaa6bd; line-height: 1.7; font-size: 17px; }
+    a {
+      display: inline-block; margin-top: 20px; padding: 14px 24px;
+      color: white; text-decoration: none; border-radius: 13px;
+      background: #7652ff; font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="logo">N</div>
+    <h1>NOVA <span>AI</span></h1>
+    <p>Твои идеи. Новые возможности.<br>Твоя собственная AI-платформа.</p>
+    <a href="#app">Начать работу</a>
+    <div id="app"></div>
+  </main>
+</body>
+</html>
